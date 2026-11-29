@@ -5,7 +5,7 @@
 **Interaction designer in London. I design and build playful things that teach people something.**
 
 [![itch.io](https://img.shields.io/badge/itch.io-tanzilgargg-FA5C5C?logo=itchdotio&logoColor=white)](https://tanzilgargg.itch.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanzil%20Garg-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanzil%20Garg-0A66C2?logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/tanzilgarg/))
 ![Based in London](https://img.shields.io/badge/based%20in-London-3D2F4F)
 
 </div>
