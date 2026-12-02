@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — TANZIL.</title>
+  <meta name="description" content="Get in touch with Tanzil Garg — opportunities, collaborations and curious ideas.">
+  <meta name="theme-color" content="#090909">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TANZIL.">
+  <meta property="og:title" content="Contact — TANZIL.">
+  <meta property="og:description" content="Get in touch with Tanzil Garg — opportunities, collaborations and curious ideas.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{if(sessionStorage.getItem('tz-seen'))d.classList.add('seen')}catch(e){}})();</script>
+</head>
+<body data-page="contact">
+  <a href="#main" class="skip">Skip to content</a>
+
+  <main id="main">
+    <header class="page-head wrap">
+      <p class="mono muted" style="margin-bottom:1.5rem">(Contact)</p>
+      <h1 class="cta__title" style="max-width:14ch" data-split="Let's make something *curious.*"></h1>
+    </header>
+    <section class="wrap" style="padding-bottom:clamp(5rem,10vw,9rem)">
+      <div class="contact-grid grid">
+        <div style="display:grid;gap:3rem;align-content:start">
+          <div style="display:grid;gap:.75rem" data-reveal><span class="mono muted">Email</span><div id="email" style="display:grid;gap:.5rem"></div></div>
+          <div style="display:grid;gap:.75rem" data-reveal><span class="mono muted">Elsewhere</span><ul id="socials" style="display:grid;gap:.25rem"></ul></div>
+          <div style="display:grid;gap:.75rem" data-reveal><span class="mono muted">Based in</span><p class="h-m" id="location"></p></div>
+        </div>
+        <div data-reveal>
+          <form class="form" id="contact-form" novalidate>
+            <fieldset class="reasons"><legend class="mono muted">What's this about?</legend><label><input type="radio" name="reason" value="Opportunity" checked><span class="chip">Opportunity</span></label><label><input type="radio" name="reason" value="Collaboration"><span class="chip">Collaboration</span></label><label><input type="radio" name="reason" value="Project idea"><span class="chip">Project idea</span></label><label><input type="radio" name="reason" value="Just saying hi"><span class="chip">Just saying hi</span></label></fieldset>
+            <div class="field"><label for="cf-name" class="mono muted">Your name</label><input id="cf-name" name="name" autocomplete="name" placeholder="Ada Lovelace"><p id="err-name" class="field-error" hidden></p></div>
+            <div class="field"><label for="cf-email" class="mono muted">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" placeholder="you@studio.com"><p id="err-email" class="field-error" hidden></p></div>
+            <div class="field"><label for="cf-message" class="mono muted">Message</label><textarea id="cf-message" name="message" rows="5" placeholder="Tell me a little about it…"></textarea><p id="err-message" class="field-error" hidden></p></div>
+            <div style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+              <button type="submit" class="btn btn--solid">Send message <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button>
+              <p class="form-status mono muted" role="status" id="form-status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

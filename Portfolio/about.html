@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — TANZIL.</title>
+  <meta name="description" content="About Tanzil Garg — a London-based multidisciplinary creative working across HCI, design, code and games.">
+  <meta name="theme-color" content="#090909">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TANZIL.">
+  <meta property="og:title" content="About — TANZIL.">
+  <meta property="og:description" content="About Tanzil Garg — a London-based multidisciplinary creative working across HCI, design, code and games.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{if(sessionStorage.getItem('tz-seen'))d.classList.add('seen')}catch(e){}})();</script>
+</head>
+<body data-page="about">
+  <a href="#main" class="skip">Skip to content</a>
+
+  <main id="main">
+    <header class="page-head wrap">
+      <p class="mono muted" style="margin-bottom:1.5rem">(About)</p>
+      <div class="about-hero grid">
+        <h1 class="about-hero__title h-xl display" id="about-title"></h1>
+        <figure class="about-portrait" id="portrait" data-reveal="clip"></figure>
+      </div>
+    </header>
+    <section class="wrap" aria-label="Introduction">
+      <div class="grid"><div class="about-intro" id="intro"></div></div>
+      <div class="grid" style="margin-top:3rem"><div id="about-links" style="grid-column:4/-1;display:flex;gap:1rem;flex-wrap:wrap" data-reveal></div></div>
+    </section>
+    <section class="section wrap" aria-labelledby="edu-title">
+      <div class="section-head"><h2 id="edu-title" class="h-l">Studies</h2><span class="mono muted" id="studies-count"></span></div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+    <section class="wrap" id="approach" aria-labelledby="approach-title" style="padding-block:2rem">
+      <div class="section-head"><h2 id="approach-title" class="h-l">How I <em class="accent">work</em></h2></div>
+      <div class="cols-3"></div>
+    </section>
+    <section class="section wrap" aria-labelledby="interest-title">
+      <div class="section-head"><h2 id="interest-title" class="h-l">Interested in</h2></div>
+      <ul class="wordcloud" id="interests" data-reveal></ul>
+      <div class="grid" style="margin-top:clamp(3rem,6vw,5rem);row-gap:2rem">
+        <p class="h-m" id="outside" style="grid-column:1/span 7" data-reveal></p>
+        <div style="grid-column:9/span 4" data-reveal><a href="playground.html" class="u-link mono">See the playground <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+      </div>
+    </section>
+    <section class="wrap" aria-labelledby="kit-title" style="padding-bottom:2rem">
+      <div class="section-head"><h2 id="kit-title" class="h-l">Toolkit</h2></div>
+      <dl class="facts grid" id="toolkit" style="margin-top:0;border-top:0"></dl>
+    </section>
+  </main>
+  <script src="js/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>
